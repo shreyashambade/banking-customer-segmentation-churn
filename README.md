@@ -79,6 +79,7 @@ To prioritize CRM spend, the table below models **illustrative planning scenario
 * **Dataset:** `10,000` records, `12` features, `0` nulls, `0` duplicate `customer_id`s.
 * **Silhouette Interpretation:** `0.2444` indicates moderate, overlapping behavioral clusters—standard for mixed binary (`active_member`) and skewed financial balance data—making persona profiling and sub-segment slicing essential alongside cluster labels.
 * **Scope:** This v1 analysis focuses on explainable driver validation and segmentation rather than deploying a black-box supervised churn classifier.
+* **Currency Convention:** The raw Kaggle dataset provides numeric `balance` and `estimated_salary` columns without an explicit currency symbol across France, Germany, and Spain. Values are reported in **USD (`$`)** following standard benchmark convention for this dataset; all churn rates, statistical tests, and cluster assignments are currency-independent.
 
 ---
 

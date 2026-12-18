@@ -1,0 +1,5 @@
+Segment,Customers,Churned_Count,Churned_AUM_M,Target_Reduction_Pct,Est_Saved_Customers,Recoverable_AUM_M,Est_Annual_NIM_K,Action
+High-Bal Dormant (Risk),2526,928,85.77,20.0,186,17.15,343.07,RM Outreach + Cross-Sell 2nd Product
+Active High-Bal Core,3037,471,58.1,10.0,47,5.81,116.21,Loyalty Yield Tier + Wealth Advisory
+Dormant Multi-Product,2364,410,37.47,15.0,62,5.62,112.4,Fee Audit + Exit-Friction Review (3-4 Prods)
+Active Low-Bal / Txn,2073,228,4.25,0.0,0,0.0,0.0,Automated Digital Nudge (Low Cost)
